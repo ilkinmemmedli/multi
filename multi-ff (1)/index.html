@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mortgage Calculator</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<main class="calculator">
+<section class="form-section">
+<header><h1>Mortgage Calculator</h1><button id="clear" type="button">Clear All</button></header>
+<form id="form">
+<label for="amount">Mortgage Amount</label>
+<div class="field"><span>£</span><input id="amount" type="number" min="0.01" step="any" required></div>
+<div class="pair">
+<div><label for="term">Mortgage Term</label><div class="field"><input id="term" type="number" min="1" step="1" required><span>years</span></div></div>
+<div><label for="rate">Interest Rate</label><div class="field"><input id="rate" type="number" min="0" step="any" required><span>%</span></div></div>
+</div>
+<fieldset><legend>Mortgage Type</legend>
+<label class="option"><input type="radio" name="type" value="repayment" required> Repayment</label>
+<label class="option"><input type="radio" name="type" value="interest"> Interest Only</label>
+</fieldset>
+<button class="calculate" type="submit"><img src="assets/images/icon-calculator.svg" alt=""> Calculate Repayments</button>
+</form>
+</section>
+<section class="results" aria-live="polite">
+<div id="empty" class="empty"><img src="assets/images/illustration-empty.svg" alt=""><h2>Results shown here</h2><p>Complete the form and click “calculate repayments” to see what your monthly repayments would be.</p></div>
+<div id="result" hidden><h2>Your results</h2><p>Your results are shown below based on the information you provided. To adjust the results, edit the form and click “calculate repayments” again.</p>
+<div class="summary"><p>Your monthly repayments</p><strong id="monthly"></strong><hr><p>Total you'll repay over the term</p><b id="total"></b></div></div>
+</section>
+</main>
+</body>
+</html>
